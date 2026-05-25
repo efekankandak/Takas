@@ -1,0 +1,74 @@
+name: takas
+description: "Takaş — İkinci El Alım Satım Uygulaması"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Networking
+  dio: ^5.7.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # UI & Fonts
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.2.0+3
+  photo_view: ^0.15.0
+
+  # Images
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+
+  # Storage & Auth
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+
+  # Location
+  geolocator: ^12.0.0
+
+  # Firebase
+  firebase_core: ^3.13.1
+  firebase_auth: ^5.5.2
+  cloud_firestore: ^5.6.6
+  firebase_storage: ^12.4.5
+  google_sign_in: ^6.2.2
+
+  # Utils
+  intl: ^0.19.0
+  timeago: ^3.7.1
+  geocoding: ^4.0.0
+  local_auth: ^2.3.0
+  url_launcher: ^6.3.1
+  speech_to_text: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  adaptive_icon_background: "#121212"
+  adaptive_icon_foreground: "assets/logo.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/images/
+    - assets/icons/

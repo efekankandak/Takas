@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1014436285465",
+    "project_id": "takas-marketplace",
+    "storage_bucket": "takas-marketplace.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014436285465:android:0863683e9aaa03f45aae88",
+        "android_client_info": {
+          "package_name": "com.takas.takas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1014436285465-eeh1sstsvuilqdgpmmqk8r0lj96m730n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.takas.takas",
+            "certificate_hash": "e475921cf8694bfb144e9854f2aa9a03ea1b1ce8"
+          }
+        },
+        {
+          "client_id": "1014436285465-k01qrkgfrbetatv6qdk7uln7d14pqmup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAShjr0FGVkn3gsRzw3l26sPFX1nui3pl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1014436285465-k01qrkgfrbetatv6qdk7uln7d14pqmup.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
